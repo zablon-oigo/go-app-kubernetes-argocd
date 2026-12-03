@@ -1,7 +1,3 @@
-## GitOps-Driven Go Application Deployment on Kubernetes with Argo CD
-
-# GitOps-Driven Go Application Deployment on Kubernetes with Argo CD
-
 ![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?logo=go&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Latest-2496ED?logo=docker&logoColor=white)
 ![Docker Hub](https://img.shields.io/badge/Docker_Hub-Image_Registry-2496ED?logo=docker&logoColor=white)
@@ -10,8 +6,10 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?logo=github-actions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
 ![YAML](https://img.shields.io/badge/YAML-Configuration-CB171E?logo=yaml&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?logo=ubuntu&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
+![Build Status](https://github.com/zablon-oigo/go-app-kubernetes-argocd/actions/workflows/ci.yaml/badge.svg)
+
+### GitOps-Driven Go Application Deployment on Kubernetes with Argo CD
+
 
 This project demonstrates an automated CI/CD and GitOps workflow for deploying a Go application to Kubernetes.
 
